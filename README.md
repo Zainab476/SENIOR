@@ -1,2 +1,2 @@
-# SENIOR
-anything related to senior project
+# SENIOR Project 👾⚡
+<h3>I Wish an Enjoyable Learning Journey For All ✨✨</h3>

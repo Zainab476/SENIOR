@@ -13,3 +13,6 @@ https://youtu.be/svQOxQde0bg
 <h2>📍figma online </h2>
 Website: https://www.figma.com/</br>
 Figma Tutorial: https://youtube.com/playlist?list=PLXDU_eVOJTx7QHLShNqIXL1Cgbxj7HlN4</h5>
+
+<h2>📍Project Activity Plan </h2>
+https://zainab-senior.monday.com/boards/1311579387
